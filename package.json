@@ -6,7 +6,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "uiforge": "./cli.mjs"
+    "uiforge": "cli.mjs"
   },
   "files": [
     "cli.mjs",
