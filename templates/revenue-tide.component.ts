@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-revenue-tide',
+  standalone: true,
+  template: `
+<div class="uf-revenue-tide &#64;container w-full min-w-0 bg-[#e8eeff] text-[#0f1e4a]"><section class="mx-auto max-w-6xl p-5 &#64;2xl:p-14"><div class="flex flex-wrap items-end justify-between gap-3"><div><p class="text-sm font-semibold text-[#3a4a85]">Net revenue, last 30 days</p><h2 class="mt-1.5 text-[length:clamp(2.75rem,10cqw,7rem)] font-extrabold leading-[.95] tracking-[-.065em]">$482,910</h2></div><span class="rounded-full bg-[#0f1e4a] px-3.5 py-1.5 text-[13px] font-semibold text-[#d5ddff]">+18.4% vs prior 30 days</span></div><div class="relative my-5 mr-2 h-32 &#64;2xl:my-8 &#64;2xl:h-56"><svg viewBox="0 0 400 120" preserveAspectRatio="none" role="img" aria-label="Revenue rising steadily over 30 days" class="block size-full overflow-visible"><defs><linearGradient id="rt-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b5bff" stop-opacity=".38"/><stop offset="1" stop-color="#3b5bff" stop-opacity="0"/></linearGradient></defs><path d="M0 90 C40 80 60 95 100 70 S160 40 200 55 S270 20 310 30 S370 10 400 5 V120 H0 Z" fill="url(#rt-fill)"/><path d="M0 90 C40 80 60 95 100 70 S160 40 200 55 S270 20 310 30 S370 10 400 5" fill="none" stroke="#3b5bff" stroke-width="3.5" stroke-linecap="round" class="[vector-effect:non-scaling-stroke]"/></svg><span class="absolute right-0 top-[4.2%] size-3.5 -translate-y-1/2 translate-x-1/2"><span class="absolute inset-0 animate-ping rounded-full bg-[#3b5bff] opacity-60 motion-reduce:animate-none"></span><span class="absolute inset-0 rounded-full border-[3px] border-[#e8eeff] bg-[#3b5bff]"></span></span></div><dl class="grid grid-cols-3 gap-3 border-t-[3px] border-[#0f1e4a] pt-3.5"><div><dt class="text-[13px] text-[#3a4a85]">Orders</dt><dd class="text-lg font-bold tracking-tight &#64;2xl:text-3xl">3,204</dd></div><div><dt class="text-[13px] text-[#3a4a85]">Average order</dt><dd class="text-lg font-bold tracking-tight &#64;2xl:text-3xl">$150.72</dd></div><div><dt class="text-[13px] text-[#3a4a85]">Refund rate</dt><dd class="text-lg font-bold tracking-tight &#64;2xl:text-3xl">1.2%</dd></div></dl></section></div>
+  `,
+})
+export class RevenueTideComponent {
+}

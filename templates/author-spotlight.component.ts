@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-author-spotlight',
+  standalone: true,
+  template: `
+<div class="uf-author-spotlight &#64;container w-full min-w-0 bg-linear-to-br from-[#ffe3d3] to-[#ffd0e2] text-[#3a1020]"><section class="mx-auto grid max-w-5xl items-center gap-5 p-5 &#64;2xl:grid-cols-[minmax(150px,.7fr)_minmax(0,2fr)] &#64;2xl:gap-16 &#64;2xl:p-16"><div class="text-center"><div class="mx-auto aspect-square w-full max-w-44 rounded-full bg-[conic-gradient(#ff7a59,#ff3d8b,#ffb703,#ff7a59)] p-2"><b class="grid size-full place-items-center rounded-full bg-[#fff1ea] text-6xl font-extrabold tracking-tighter text-[#c2255c]">AO</b></div><p class="mt-3.5 text-xl font-extrabold">Amara Okafor</p><p class="text-sm text-[#7a3a52]">Writes about work and calm</p></div><div><blockquote class="relative pt-[.6em] text-3xl font-extrabold leading-[1.05] tracking-tighter before:absolute before:-top-[.28em] before:-left-[.04em] before:text-[2.4em] before:leading-none before:text-[#ff3d8b] before:content-['“'] &#64;2xl:text-5xl">Good teams don’t move faster. They waste less of each other’s day.</blockquote><h3 class="mb-2 mt-5 text-sm font-semibold &#64;2xl:mt-8">Latest from Amara</h3><ul class="flex flex-wrap gap-2"><li><a href="/blog/0" class="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-2 text-sm font-semibold shadow-[0_8px_18px_-12px_#3a1020] transition hover:-translate-y-0.5 hover:bg-[#3a1020] hover:text-white"><span>Why I stopped taking meetings on Tuesdays</span><em class="text-xs font-medium not-italic opacity-60">3 min</em></a></li><li><a href="/blog/1" class="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-2 text-sm font-semibold shadow-[0_8px_18px_-12px_#3a1020] transition hover:-translate-y-0.5 hover:bg-[#3a1020] hover:text-white"><span>A gentler way to give feedback</span><em class="text-xs font-medium not-italic opacity-60">6 min</em></a></li><li><a href="/blog/2" class="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-2 text-sm font-semibold shadow-[0_8px_18px_-12px_#3a1020] transition hover:-translate-y-0.5 hover:bg-[#3a1020] hover:text-white"><span>Notes from ten years of remote</span><em class="text-xs font-medium not-italic opacity-60">9 min</em></a></li></ul></div></section></div>
+  `,
+})
+export class AuthorSpotlightComponent {
+}

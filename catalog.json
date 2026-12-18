@@ -1,0 +1,1526 @@
+[
+  {
+    "slug": "paloma-fixed-navbar",
+    "name": "Paloma",
+    "category": "Navigation Bars",
+    "description": "Paloma fixed navigation with a right-side mobile menu.",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "offset-fixed-navbar",
+    "name": "Offset",
+    "category": "Navigation Bars",
+    "description": "Offset fixed navigation with a right-side mobile menu.",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "luma-audio-fixed-navbar",
+    "name": "Luma Audio",
+    "category": "Navigation Bars",
+    "description": "Luma Audio fixed navigation with a right-side mobile menu.",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "studio-nami-fixed-navbar",
+    "name": "Studio Nami",
+    "category": "Navigation Bars",
+    "description": "Studio Nami fixed navigation with a right-side mobile menu.",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "tessera-fixed-navbar",
+    "name": "Tessera",
+    "category": "Navigation Bars",
+    "description": "Tessera fixed navigation with a right-side mobile menu.",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "terra-office-fixed-nav",
+    "name": "Terra Office",
+    "category": "Navigation Bars",
+    "description": "Terra Office fixed responsive navigation",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "facet-studio-fixed-nav",
+    "name": "Facet Studio",
+    "category": "Navigation Bars",
+    "description": "Facet Studio fixed responsive navigation",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "indexbase-fixed-nav",
+    "name": "Indexbase",
+    "category": "Navigation Bars",
+    "description": "Indexbase fixed responsive navigation",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "casa-forma-fixed-nav",
+    "name": "CASA FORMA",
+    "category": "Navigation Bars",
+    "description": "CASA FORMA fixed responsive navigation",
+    "tags": [
+      "Navbar",
+      "Fixed",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "folio-issue-masthead-nav",
+    "name": "Sunday Ledger Masthead",
+    "category": "Navigation Bars",
+    "description": "Sunday Ledger navigation with a right-side mobile menu.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Masthead",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "alder-civic-service-nav",
+    "name": "Traverse Trail Map Navigation",
+    "category": "Navigation Bars",
+    "description": "Traverse navigation with a right-side mobile menu.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Sticky Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "afterlight-pill-gallery-nav",
+    "name": "Objects Floating Shop Bar",
+    "category": "Navigation Bars",
+    "description": "Floating Navigation with a right-side mobile drawer for New In, Lighting, Furniture, Archive.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Floating Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "assembly-forum-nav",
+    "name": "Relay Product Mega Menu",
+    "category": "Navigation Bars",
+    "description": "Mega Menu with a right-side mobile drawer for Products, Integrations, Developers, Pricing.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Mega Menu",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "sidecar-docs-directory-nav",
+    "name": "Northstar Console Switchboard",
+    "category": "Navigation Bars",
+    "description": "Workspace Tabs with a right-side mobile drawer for Overview, Activity, Limits, Settings.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Workspace Tabs",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "north-trail-route-nav",
+    "name": "West Hall Civic Utility Bar",
+    "category": "Navigation Bars",
+    "description": "Utility Navigation with a right-side mobile drawer for Visit, Borrow, Research, Events.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Utility Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "linden-room-shop-mega-nav",
+    "name": "Soundboard Station Menu",
+    "category": "Navigation Bars",
+    "description": "Media Navigation with a right-side mobile drawer for Live, Shows, Schedule, Archive.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Media Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "bridge-language-switch-nav",
+    "name": "Unit 04 Architect’s Side Rail",
+    "category": "Navigation Bars",
+    "description": "Side Rail with a right-side mobile drawer for Projects, Practice, Journal, Contact.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Side Rail",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "blackstone-university-department-nav",
+    "name": "Passing Lane Sports Dock",
+    "category": "Navigation Bars",
+    "description": "Bottom Navigation with a right-side mobile drawer for Schedule, Results, Teams, Training.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Bottom Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "district-radio-tabbar",
+    "name": "Semaphore Documentation Index",
+    "category": "Navigation Bars",
+    "description": "Documentation Navigation with a right-side mobile drawer for Start, Guides, API, Changelog.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Documentation Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "copper-table-centered-nav",
+    "name": "Night Circuit Event Navigation",
+    "category": "Navigation Bars",
+    "description": "Event Navigation with a right-side mobile drawer for Lineup, Venues, Times, Travel.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Event Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "sill-portfolio-side-rail",
+    "name": "Copper Table Reservation Bar",
+    "category": "Navigation Bars",
+    "description": "Centered Navigation with a right-side mobile drawer for Dinner, Drinks, The Room, Find Us.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Centered Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "common-ground-donation-nav",
+    "name": "Aster Global Language Bar",
+    "category": "Navigation Bars",
+    "description": "Language Selector with a right-side mobile drawer for Destinations, Passes, Help, Account.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Language Selector",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "lane-eight-sport-nav",
+    "name": "Block Type Catalogue Bar",
+    "category": "Navigation Bars",
+    "description": "Brutalist Navigation with a right-side mobile drawer for Typefaces, Specimens, Licences, About.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Brutalist Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "crosstown-station-nav",
+    "name": "Common Garden Service Banner",
+    "category": "Navigation Bars",
+    "description": "Announcement Bar with a right-side mobile drawer for Our work, Plots, Volunteer, About.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Announcement Bar",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "parcel-driver-command-bar",
+    "name": "Parcel Driver Command Bar",
+    "category": "Navigation Bars",
+    "description": "Driver Navigation with a right-side mobile drawer for My Route, Pickups, Drop-offs, Support.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Driver Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "rooftop-cinema-ticket-header",
+    "name": "Rooftop Cinema Ticket Header",
+    "category": "Navigation Bars",
+    "description": "Ticket Navigation with a right-side mobile drawer for Screenings, Tickets, Private Hire, Access.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Ticket Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "fieldwork-index-navigation",
+    "name": "Fieldwork Index Navigation",
+    "category": "Navigation Bars",
+    "description": "Index Navigation with a right-side mobile drawer for Overview, Research, Material, Notes.",
+    "tags": [
+      "Navigation Bars",
+      "Navbar",
+      "Index Navigation",
+      "Responsive",
+      "Right Drawer"
+    ]
+  },
+  {
+    "slug": "aurora-mesh-launch",
+    "name": "Aurora Mesh Launch",
+    "category": "Hero Sections",
+    "description": "Animated aurora gradient hero with glass pill, gradient headline, glowing CTA and stats.",
+    "tags": [
+      "Hero Sections",
+      "SaaS",
+      "Gradient"
+    ]
+  },
+  {
+    "slug": "neon-night-drive",
+    "name": "Neon Night Drive",
+    "category": "Hero Sections",
+    "description": "Synthwave festival hero with a striped sun, perspective grid and glowing type.",
+    "tags": [
+      "Hero Sections",
+      "Event",
+      "Synthwave"
+    ]
+  },
+  {
+    "slug": "orbit-product-hero",
+    "name": "Orbit Product Hero",
+    "category": "Hero Sections",
+    "description": "Dark product hero with an animated orbital system built from utilities.",
+    "tags": [
+      "Hero Sections",
+      "Tech",
+      "Animated"
+    ]
+  },
+  {
+    "slug": "ink-type-studio",
+    "name": "Ink Type Studio",
+    "category": "Hero Sections",
+    "description": "Editorial studio hero with an oversized outlined headline on warm paper.",
+    "tags": [
+      "Hero Sections",
+      "Agency",
+      "Typography"
+    ]
+  },
+  {
+    "slug": "spotlight-bento-hero",
+    "name": "Spotlight Bento Hero",
+    "category": "Hero Sections",
+    "description": "Dark hero with bold headline and a bento grid of metrics with a rotating glow card.",
+    "tags": [
+      "Hero Sections",
+      "Dashboard",
+      "Bento"
+    ]
+  },
+  {
+    "slug": "phone-float-app",
+    "name": "Phone Float App",
+    "category": "Hero Sections",
+    "description": "App landing hero with a utility-built phone and floating notification cards.",
+    "tags": [
+      "Hero Sections",
+      "Mobile App",
+      "Mockup"
+    ]
+  },
+  {
+    "slug": "neo-brutal-maker",
+    "name": "Neo Brutal Maker",
+    "category": "Hero Sections",
+    "description": "Loud neo-brutalist hero with hard shadows, stickers and rotated stat cards.",
+    "tags": [
+      "Hero Sections",
+      "Brutalist",
+      "Portfolio"
+    ]
+  },
+  {
+    "slug": "maison-aurum-watch",
+    "name": "Maison Aurum Watch",
+    "category": "Hero Sections",
+    "description": "Luxury black and gold hero with a watch face drawn in utilities and a sweeping second hand.",
+    "tags": [
+      "Hero Sections",
+      "Luxury",
+      "Jewelry"
+    ]
+  },
+  {
+    "slug": "vortex-arena-gaming",
+    "name": "Vortex Arena Gaming",
+    "category": "Hero Sections",
+    "description": "Angular esports hero with slanted colour blocks, skewed CTA and player stat bars.",
+    "tags": [
+      "Hero Sections",
+      "Gaming",
+      "Esports"
+    ]
+  },
+  {
+    "slug": "learnly-course-hero",
+    "name": "Learnly Course Hero",
+    "category": "Hero Sections",
+    "description": "Friendly education hero with pastel blobs, a course card and a progress ring.",
+    "tags": [
+      "Hero Sections",
+      "Education",
+      "Pastel"
+    ]
+  },
+  {
+    "slug": "ledger-nine-fintech",
+    "name": "Ledger Nine Fintech",
+    "category": "Hero Sections",
+    "description": "Fintech hero with a gradient-border dashboard card, sparkline chart and floating chip.",
+    "tags": [
+      "Hero Sections",
+      "Fintech",
+      "Dashboard"
+    ]
+  },
+  {
+    "slug": "orbit-access",
+    "name": "Orbit Early Access",
+    "category": "CTA Sections",
+    "description": "A private beta invitation above a glowing CSS horizon, with release notes.",
+    "tags": [
+      "CTA Sections",
+      "Technology",
+      "Waitlist"
+    ]
+  },
+  {
+    "slug": "cove-wallet",
+    "name": "Cove Digital Wallet",
+    "category": "CTA Sections",
+    "description": "A virtual card signup featuring a pair of angled payment cards drawn in CSS.",
+    "tags": [
+      "CTA Sections",
+      "Finance",
+      "App"
+    ]
+  },
+  {
+    "slug": "interface-day",
+    "name": "Interface Day Pass",
+    "category": "CTA Sections",
+    "description": "A compact event pass with a prominent date, venue and perforated stub.",
+    "tags": [
+      "CTA Sections",
+      "Conference",
+      "Event"
+    ]
+  },
+  {
+    "slug": "index-studio",
+    "name": "Index Studio Enquiries",
+    "category": "CTA Sections",
+    "description": "A single oversized email link with a rotating arrow and studio availability.",
+    "tags": [
+      "CTA Sections",
+      "Agency",
+      "Contact"
+    ]
+  },
+  {
+    "slug": "office-hours",
+    "name": "Mentor Office Hours",
+    "category": "CTA Sections",
+    "description": "A compact scheduling CTA with three example booking links in local time.",
+    "tags": [
+      "CTA Sections",
+      "Mentorship",
+      "Scheduling"
+    ]
+  },
+  {
+    "slug": "off-grid",
+    "name": "Off Grid Podcast",
+    "category": "CTA Sections",
+    "description": "A podcast episode link with a decorative waveform and large play symbol.",
+    "tags": [
+      "CTA Sections",
+      "Audio",
+      "Podcast"
+    ]
+  },
+  {
+    "slug": "on-air-control-room",
+    "name": "On Air Control Room",
+    "category": "Bento Grids",
+    "description": "Broadcast bento with an audio-meter illustration, next segment rundown, and current studio information.",
+    "tags": [
+      "Bento Grids",
+      "Broadcast",
+      "Dashboard"
+    ]
+  },
+  {
+    "slug": "stock-watch-bento",
+    "name": "Stock Watch Bento",
+    "category": "Bento Grids",
+    "description": "Inventory dashboard summary with a reorder queue, warehouse capacity and incoming stock.",
+    "tags": [
+      "Bento Grids",
+      "Inventory",
+      "Dashboard"
+    ]
+  },
+  {
+    "slug": "publisher-front-list",
+    "name": "Publisher Front List",
+    "category": "Bento Grids",
+    "description": "Publisher Front List · Bento Grids",
+    "tags": [
+      "Bento Grids"
+    ]
+  },
+  {
+    "slug": "night-service-map",
+    "name": "Night Service Map",
+    "category": "Bento Grids",
+    "description": "Night Service Map · Bento Grids",
+    "tags": [
+      "Bento Grids"
+    ]
+  },
+  {
+    "slug": "listening-room-sessions",
+    "name": "Listening Room Sessions",
+    "category": "Bento Grids",
+    "description": "Listening Room Sessions · Bento Grids",
+    "tags": [
+      "Bento Grids"
+    ]
+  },
+  {
+    "slug": "billing-toggle-tiers",
+    "name": "Billing Toggle Tiers",
+    "category": "Pricing Sections",
+    "description": "Three plans with a monthly and annual switch and a glowing featured middle card.",
+    "tags": [
+      "Pricing Sections",
+      "Toggle",
+      "Three Tiers"
+    ]
+  },
+  {
+    "slug": "plan-comparison-table",
+    "name": "Plan Comparison Table",
+    "category": "Pricing Sections",
+    "description": "A dark comparison table with a highlighted plan column and clear check marks.",
+    "tags": [
+      "Pricing Sections",
+      "Table",
+      "Comparison"
+    ]
+  },
+  {
+    "slug": "free-vs-pro-versus",
+    "name": "Free Vs Pro",
+    "category": "Pricing Sections",
+    "description": "Two plans facing off with a round VS badge between them.",
+    "tags": [
+      "Pricing Sections",
+      "Two Plans",
+      "Versus"
+    ]
+  },
+  {
+    "slug": "neon-gradient-tiers",
+    "name": "Neon Gradient Tiers",
+    "category": "Pricing Sections",
+    "description": "Dark tiers with gradient borders, gradient prices and a glowing best-value card.",
+    "tags": [
+      "Pricing Sections",
+      "Neon",
+      "Three Tiers"
+    ]
+  },
+  {
+    "slug": "docs-search-dialog-header",
+    "name": "Docs Search Dialog Header",
+    "category": "Header Sections",
+    "description": "A docs header whose search button opens a native modal dialog, with no script needed.",
+    "tags": [
+      "Header Sections",
+      "Search",
+      "Dialog"
+    ]
+  },
+  {
+    "slug": "tabs-page-header",
+    "name": "Tabs Page Header",
+    "category": "Header Sections",
+    "description": "A dashboard page header with a title, avatar stack, actions and underlined tabs that react to clicks.",
+    "tags": [
+      "Header Sections",
+      "Dashboard",
+      "Tabs",
+      "Interactive"
+    ]
+  },
+  {
+    "slug": "announcement-gradient-navbar",
+    "name": "Announcement Gradient Navbar",
+    "category": "Header Sections",
+    "description": "A gradient announcement bar above a crisp navbar with animated underline links.",
+    "tags": [
+      "Header Sections",
+      "Announcement",
+      "Navbar"
+    ]
+  },
+  {
+    "slug": "record-status-heading",
+    "name": "Record Status Heading",
+    "category": "Header Sections",
+    "description": "A case header with a status badge, department line and a three-step progress tracker.",
+    "tags": [
+      "Header Sections",
+      "Page Heading",
+      "Status"
+    ]
+  },
+  {
+    "slug": "sunday-letter-signup",
+    "name": "Sunday Letter Signup",
+    "category": "Newsletter Sections",
+    "description": "Newsletter signup with a clear email label and a folded-envelope illustration built in CSS.",
+    "tags": [
+      "Newsletter Sections",
+      "Email Form",
+      "Newsletter"
+    ]
+  },
+  {
+    "slug": "post-room-airmail",
+    "name": "Post Room Airmail",
+    "category": "Newsletter Sections",
+    "description": "Post Room Airmail · Newsletter Sections",
+    "tags": [
+      "Newsletter Sections"
+    ]
+  },
+  {
+    "slug": "garden-season-notes",
+    "name": "Thursday Reading List",
+    "category": "Newsletter Sections",
+    "description": "An editorial signup with a mint submit button, reader stamps and a soft wash.",
+    "tags": [
+      "Newsletter Sections",
+      "Newsletter"
+    ]
+  },
+  {
+    "slug": "reading-room-frequency-signup",
+    "name": "Reading Room Frequency Signup",
+    "category": "Newsletter Sections",
+    "description": "A newsletter subscription form lets readers choose a delivery cadence.",
+    "tags": [
+      "Newsletter Sections"
+    ]
+  },
+  {
+    "slug": "fleet-gauges",
+    "name": "Fleet Gauges",
+    "category": "Stats",
+    "description": "Four glowing 270-degree arc gauges with centered readouts for device fleet health.",
+    "tags": [
+      "Stats",
+      "Gauge",
+      "Dashboard"
+    ]
+  },
+  {
+    "slug": "revenue-tide",
+    "name": "Revenue Tide",
+    "category": "Stats",
+    "description": "Oversized revenue figure over a smooth gradient area chart with a pulsing end marker.",
+    "tags": [
+      "Stats",
+      "Chart",
+      "Revenue"
+    ]
+  },
+  {
+    "slug": "orbit-audience",
+    "name": "Orbit Audience",
+    "category": "Stats",
+    "description": "Audience segments circling a glowing total on animated orbital rings.",
+    "tags": [
+      "Stats",
+      "Orbit",
+      "Audience"
+    ]
+  },
+  {
+    "slug": "weekly-orders-blocks",
+    "name": "Weekly Orders Blocks",
+    "category": "Stats",
+    "description": "Neo-brutalist weekly order chart with chunky bars, hard shadows and a highlighted peak day.",
+    "tags": [
+      "Stats",
+      "Bar Chart",
+      "Orders"
+    ]
+  },
+  {
+    "slug": "match-face-off",
+    "name": "Match Face-Off",
+    "category": "Stats",
+    "description": "Head-to-head match statistics with a giant scoreline and split comparison bars.",
+    "tags": [
+      "Stats",
+      "Comparison",
+      "Sports"
+    ]
+  },
+  {
+    "slug": "study-streak-grid",
+    "name": "Study Streak Grid",
+    "category": "Stats",
+    "description": "A 20-week activity heat grid beside a large current-streak count.",
+    "tags": [
+      "Stats",
+      "Heatmap",
+      "Streak"
+    ]
+  },
+  {
+    "slug": "signup-funnel",
+    "name": "Signup Funnel",
+    "category": "Stats",
+    "description": "A tapering four-stage conversion funnel with colored stages and plain-language labels.",
+    "tags": [
+      "Stats",
+      "Funnel",
+      "Conversion"
+    ]
+  },
+  {
+    "slug": "verified-review-breakdown",
+    "name": "Verified Review Breakdown",
+    "category": "Testimonials",
+    "description": "Product review panel with an accessible ratings histogram and filters for sample customer reviews.",
+    "tags": [
+      "Testimonials",
+      "Ratings",
+      "Filter"
+    ]
+  },
+  {
+    "slug": "opinion-register",
+    "name": "Opinion Register",
+    "category": "Testimonials",
+    "description": "Testimonials built to adapt to your site.",
+    "tags": [
+      "Testimonials",
+      "Editorial"
+    ]
+  },
+  {
+    "slug": "imprint-testimonial-card",
+    "name": "Imprint Testimonial Card",
+    "category": "Testimonials",
+    "description": "Testimonial Cards built to adapt to your site.",
+    "tags": [
+      "Testimonial Cards",
+      "Quote"
+    ]
+  },
+  {
+    "slug": "design-partnership",
+    "name": "Bindery Review Wall",
+    "category": "Testimonials",
+    "description": "A staggered wall of short notes from the print workshop.",
+    "tags": [
+      "Testimonials",
+      "Review Wall"
+    ]
+  },
+  {
+    "slug": "letter-of-recommendation",
+    "name": "Letter of Recommendation",
+    "category": "Testimonials",
+    "description": "Letter of Recommendation · Testimonials",
+    "tags": [
+      "Testimonials"
+    ]
+  },
+  {
+    "slug": "spotlight-story",
+    "name": "Spotlight Story",
+    "category": "Blog Sections",
+    "description": "A full-bleed gradient hero story with a glass reading card and a short list of next reads.",
+    "tags": [
+      "Blog Sections",
+      "Featured",
+      "Hero"
+    ]
+  },
+  {
+    "slug": "fanned-deck",
+    "name": "Fanned Deck",
+    "category": "Blog Sections",
+    "description": "Three tilted post cards with patterned faces that straighten and lift on hover.",
+    "tags": [
+      "Blog Sections",
+      "Cards",
+      "Playful"
+    ]
+  },
+  {
+    "slug": "journal-timeline",
+    "name": "Journal Timeline",
+    "category": "Blog Sections",
+    "description": "A center-line timeline of posts with date markers and alternating cards.",
+    "tags": [
+      "Blog Sections",
+      "Timeline",
+      "Changelog"
+    ]
+  },
+  {
+    "slug": "terminal-log",
+    "name": "Terminal Log",
+    "category": "Blog Sections",
+    "description": "A terminal-window blog index listing posts as dated lines with a blinking cursor.",
+    "tags": [
+      "Blog Sections",
+      "Developer",
+      "Terminal"
+    ]
+  },
+  {
+    "slug": "bento-mosaic",
+    "name": "Bento Mosaic",
+    "category": "Blog Sections",
+    "description": "A bold six-tile mosaic with one hero tile, a tall tile and wide tiles, each with its own color and shape.",
+    "tags": [
+      "Blog Sections",
+      "Bento",
+      "Grid"
+    ]
+  },
+  {
+    "slug": "reading-shelf",
+    "name": "Reading Shelf",
+    "category": "Blog Sections",
+    "description": "Posts as book spines on a shelf with vertical titles that lift out on hover.",
+    "tags": [
+      "Blog Sections",
+      "Shelf",
+      "Library"
+    ]
+  },
+  {
+    "slug": "author-spotlight",
+    "name": "Author Spotlight",
+    "category": "Blog Sections",
+    "description": "A writer profile with a gradient-ring avatar, a pull quote and their latest posts.",
+    "tags": [
+      "Blog Sections",
+      "Author",
+      "Profile"
+    ]
+  },
+  {
+    "slug": "topic-tabs",
+    "name": "Topic Tabs",
+    "category": "Blog Sections",
+    "description": "Pure-CSS category tabs that swap a colored art panel and a list of three posts.",
+    "tags": [
+      "Blog Sections",
+      "Tabs",
+      "Categories"
+    ]
+  },
+  {
+    "slug": "night-support",
+    "name": "Orbit Support",
+    "category": "Contact Sections",
+    "description": "A simple three-field technical support form.",
+    "tags": [
+      "Contact Sections",
+      "Support",
+      "Help"
+    ]
+  },
+  {
+    "slug": "kind-mail",
+    "name": "Kind Mail",
+    "category": "Contact Sections",
+    "description": "A general contact form with a mail icon.",
+    "tags": [
+      "Contact Sections",
+      "General",
+      "Message"
+    ]
+  },
+  {
+    "slug": "feedback-line",
+    "name": "Goodword Feedback",
+    "category": "Contact Sections",
+    "description": "A single rating menu, a comment and an optional reply address.",
+    "tags": [
+      "Contact Sections",
+      "Feedback",
+      "Survey"
+    ]
+  },
+  {
+    "slug": "diwan-call",
+    "name": "Diwan Arabic Callback",
+    "category": "Contact Sections",
+    "description": "An Arabic callback form with only two required fields.",
+    "tags": [
+      "Contact Sections",
+      "Arabic",
+      "Callback"
+    ]
+  },
+  {
+    "slug": "ink-press",
+    "name": "Ink Press Office",
+    "category": "Contact Sections",
+    "description": "A high-contrast press contact with three essential fields.",
+    "tags": [
+      "Contact Sections",
+      "Media",
+      "Press"
+    ]
+  },
+  {
+    "slug": "workshop-collective",
+    "name": "Workshop Collective",
+    "category": "Team Sections",
+    "description": "Team built to adapt to your site.",
+    "tags": [
+      "Team",
+      "Editorial"
+    ]
+  },
+  {
+    "slug": "crew-call-sheet",
+    "name": "Crew Call Sheet",
+    "category": "Team Sections",
+    "description": "Crew Call Sheet · Team Sections",
+    "tags": [
+      "Team Sections"
+    ]
+  },
+  {
+    "slug": "studio-desk-map",
+    "name": "Studio Desk Map",
+    "category": "Team Sections",
+    "description": "Studio Desk Map · Team Sections",
+    "tags": [
+      "Team Sections"
+    ]
+  },
+  {
+    "slug": "department-contacts",
+    "name": "Department Contacts",
+    "category": "Team Sections",
+    "description": "Department Contacts · Team Sections",
+    "tags": [
+      "Team Sections"
+    ]
+  },
+  {
+    "slug": "founding-partner-spotlight",
+    "name": "Founding Partner Spotlight",
+    "category": "Logo Clouds",
+    "description": "A small partner section with one primary collaboration and a supporting wordmark rail.",
+    "tags": [
+      "Logo Clouds",
+      "Partners",
+      "Wordmarks"
+    ]
+  },
+  {
+    "slug": "field-partner-registry",
+    "name": "Field Partner Registry",
+    "category": "Logo Clouds",
+    "description": "A registry of independent makers grouped by material and location.",
+    "tags": [
+      "Partners",
+      "Logo Cloud"
+    ]
+  },
+  {
+    "slug": "partner-index-a-to-z",
+    "name": "Partner Index A to Z",
+    "category": "Logo Clouds",
+    "description": "Partner Index A to Z · Logo Clouds",
+    "tags": [
+      "Logo Clouds"
+    ]
+  },
+  {
+    "slug": "festival-credit-roll",
+    "name": "The Makers’ Lineup",
+    "category": "Logo Clouds",
+    "description": "A partner logo cloud styled as a festival programme with six distinctive wordmarks.",
+    "tags": [
+      "Logo Clouds",
+      "Wordmarks",
+      "Partner Grid"
+    ]
+  },
+  {
+    "slug": "production-partners-credit-block",
+    "name": "Production Partners Credit Block",
+    "category": "Logo Clouds",
+    "description": "Partner names arranged like a film credit panel with varied wordmark treatments.",
+    "tags": [
+      "Logo Clouds"
+    ]
+  },
+  {
+    "slug": "chat-bubbles",
+    "name": "Chat Bubbles",
+    "category": "FAQs",
+    "description": "Questions as sent messages and answers as replies, in a messaging-style accordion.",
+    "tags": [
+      "FAQs",
+      "Accordion",
+      "Chat"
+    ]
+  },
+  {
+    "slug": "sticky-topics",
+    "name": "Sticky Topics",
+    "category": "FAQs",
+    "description": "A sticky topic index beside grouped accordions with animated plus icons.",
+    "tags": [
+      "FAQs",
+      "Accordion",
+      "Sidebar"
+    ]
+  },
+  {
+    "slug": "flip-cards",
+    "name": "Flip Cards",
+    "category": "FAQs",
+    "description": "Question cards that flip in 3D to reveal the answer on hover, focus or tap.",
+    "tags": [
+      "FAQs",
+      "Cards",
+      "3D"
+    ]
+  },
+  {
+    "slug": "search-faq",
+    "name": "Search FAQ",
+    "category": "FAQs",
+    "description": "A large search field that filters accordion questions as you type.",
+    "tags": [
+      "FAQs",
+      "Search",
+      "Filter"
+    ]
+  },
+  {
+    "slug": "support-console",
+    "name": "Support Console",
+    "category": "FAQs",
+    "description": "A contact card beside warm accordions whose open item glows with an orange border.",
+    "tags": [
+      "FAQs",
+      "Support",
+      "Contact"
+    ]
+  },
+  {
+    "slug": "stripe-list",
+    "name": "Stripe List",
+    "category": "FAQs",
+    "description": "A bold oversized heading with a tilted sticker and color-striped accordion cards.",
+    "tags": [
+      "FAQs",
+      "Accordion",
+      "Colorful"
+    ]
+  },
+  {
+    "slug": "verdict-cards",
+    "name": "Verdict Cards",
+    "category": "FAQs",
+    "description": "Billing questions answered up front with a big verdict chip on each card.",
+    "tags": [
+      "FAQs",
+      "Cards",
+      "Pricing"
+    ]
+  },
+  {
+    "slug": "booking-journey",
+    "name": "Booking Journey",
+    "category": "FAQs",
+    "description": "A four-stage stepper that groups questions by where the visitor is in their booking.",
+    "tags": [
+      "FAQs",
+      "Stepper",
+      "Process"
+    ]
+  },
+  {
+    "slug": "maison-editorial",
+    "name": "Maison Editorial",
+    "category": "Footers",
+    "description": "An ivory fashion footer with a centered masthead, a ruled directory and client services.",
+    "tags": [
+      "Footers",
+      "Maison Orée",
+      "Modern"
+    ]
+  },
+  {
+    "slug": "summit-outfitters",
+    "name": "Summit Outfitters",
+    "category": "Footers",
+    "description": "A dark outdoor retail footer with service shortcuts, a company signature and shopping links.",
+    "tags": [
+      "Footers",
+      "Crag Supply",
+      "Bold"
+    ]
+  },
+  {
+    "slug": "hearth-linen",
+    "name": "Hearth & Linen",
+    "category": "Footers",
+    "description": "A warm homewares directory next to a deep terracotta journal panel.",
+    "tags": [
+      "Footers",
+      "Hearth & Linen",
+      "Creative"
+    ]
+  },
+  {
+    "slug": "signal-cloud",
+    "name": "Signal Cloud",
+    "category": "Footers",
+    "description": "A midnight software footer with a compact product directory and a system-status link.",
+    "tags": [
+      "Footers",
+      "Signalbase",
+      "Modern"
+    ]
+  },
+  {
+    "slug": "harbour-guesthouse",
+    "name": "Harbour Guesthouse",
+    "category": "Footers",
+    "description": "A coastal hospitality footer with booking, front-desk details and guest information.",
+    "tags": [
+      "Footers",
+      "Casa Porto",
+      "Modern"
+    ]
+  },
+  {
+    "slug": "studio-correspondence",
+    "name": "Studio Correspondence",
+    "category": "Footers",
+    "description": "A high-contrast studio footer with an enquiry row and separate work, office and information menus.",
+    "tags": [
+      "Footers",
+      "Forma Office",
+      "Bold"
+    ]
+  },
+  {
+    "slug": "blush-beauty",
+    "name": "Blush Beauty",
+    "category": "Footers",
+    "description": "A blush skincare footer with a consultation panel and clear retail navigation.",
+    "tags": [
+      "Footers",
+      "Petal Theory",
+      "Modern"
+    ]
+  },
+  {
+    "slug": "market-hall",
+    "name": "Market Hall",
+    "category": "Footers",
+    "description": "A cobalt grocery footer with a contrasting pickup strip and local shopping information.",
+    "tags": [
+      "Footers",
+      "Market Hall",
+      "Bold"
+    ]
+  },
+  {
+    "slug": "sunday-review",
+    "name": "Sunday Review",
+    "category": "Footers",
+    "description": "An independent publication footer with a double-rule masthead, reader services and editorial contacts.",
+    "tags": [
+      "Footers",
+      "The Sunday Review",
+      "Creative"
+    ]
+  },
+  {
+    "slug": "dar-nasj",
+    "name": "Dar Nasj",
+    "category": "Footers",
+    "description": "An Arabic homewares footer with right-to-left navigation, customer care and maker links.",
+    "tags": [
+      "Footers",
+      "Dar Nasj",
+      "Modern"
+    ]
+  },
+  {
+    "slug": "edition-books",
+    "name": "Edition Books",
+    "category": "Carousels",
+    "description": "New on the shelf — Small Hours, On Common Ground, The Quiet Index.",
+    "tags": [
+      "Carousels",
+      "Books",
+      "Swipe"
+    ]
+  },
+  {
+    "slug": "kiln-roasters",
+    "name": "Kiln Roasters",
+    "category": "Carousels",
+    "description": "Single-origin releases — El Mirador, Bensa, Cerro Azul.",
+    "tags": [
+      "Carousels",
+      "Coffee",
+      "Swipe"
+    ]
+  },
+  {
+    "slug": "chromatic-prints",
+    "name": "Chromatic Prints",
+    "category": "Carousels",
+    "description": "Studio print series — Counterform, Night Portal, Tidal Rhythm.",
+    "tags": [
+      "Carousels",
+      "Art prints",
+      "Swipe"
+    ]
+  },
+  {
+    "slug": "essence-library",
+    "name": "Essence Library",
+    "category": "Carousels",
+    "description": "The fragrance cabinet — Bois de Nuit, Néroli Matin, Figue Verte.",
+    "tags": [
+      "Carousels",
+      "Fragrance",
+      "Swipe"
+    ]
+  },
+  {
+    "slug": "afterdark-sessions",
+    "name": "Afterdark Sessions",
+    "category": "Carousels",
+    "description": "Upcoming sessions — Late Frequency, Velvet Static, Daybreak Dub.",
+    "tags": [
+      "Carousels",
+      "Live music",
+      "Swipe"
+    ]
+  },
+  {
+    "slug": "uiforge-studio-access",
+    "name": "UIForge Studio",
+    "category": "Sign-In Sections",
+    "description": "UIForge Studio username-based ar access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "ar"
+    ]
+  },
+  {
+    "slug": "kiln-bench-kiosk-login",
+    "name": "Kiln Bench",
+    "category": "Sign-In Sections",
+    "description": "Kiln Studio username-based pin access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "pin"
+    ]
+  },
+  {
+    "slug": "sidecar-device-passkey-login",
+    "name": "Sidecar Console",
+    "category": "Sign-In Sections",
+    "description": "Sidecar username-based passkey access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "passkey"
+    ]
+  },
+  {
+    "slug": "folio-reading-room-link",
+    "name": "Folio Letters",
+    "category": "Sign-In Sections",
+    "description": "Folio Press username-based link access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "link"
+    ]
+  },
+  {
+    "slug": "district-six-digit-check",
+    "name": "District Access",
+    "category": "Sign-In Sections",
+    "description": "District username-based otp access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "otp"
+    ]
+  },
+  {
+    "slug": "common-ground-role-gateway",
+    "name": "Common Ground",
+    "category": "Sign-In Sections",
+    "description": "Common Ground username-based role access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "role"
+    ]
+  },
+  {
+    "slug": "bridge-bilingual-member-login",
+    "name": "Bridge Members",
+    "category": "Sign-In Sections",
+    "description": "جسر | Bridge username-based bilingual access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "bilingual"
+    ]
+  },
+  {
+    "slug": "open-bench-password-reset",
+    "name": "Open Bench",
+    "category": "Sign-In Sections",
+    "description": "Open Bench username-based reset access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "reset"
+    ]
+  },
+  {
+    "slug": "assembly-ticket-access",
+    "name": "Assembly Pass",
+    "category": "Sign-In Sections",
+    "description": "Assembly username-based ticket access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "ticket"
+    ]
+  },
+  {
+    "slug": "plot-admin-verification",
+    "name": "Plot Admin",
+    "category": "Sign-In Sections",
+    "description": "Plot Console username-based verify access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "verify"
+    ]
+  },
+  {
+    "slug": "nocturne-private-screening",
+    "name": "Nocturne Cinema",
+    "category": "Sign-In Sections",
+    "description": "Nocturne username-based screen access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "screen"
+    ]
+  },
+  {
+    "slug": "west-hall-card-login",
+    "name": "West Hall",
+    "category": "Sign-In Sections",
+    "description": "West Hall username-based library access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "library"
+    ]
+  },
+  {
+    "slug": "archive-account-recovery-choices",
+    "name": "Archive Recovery",
+    "category": "Sign-In Sections",
+    "description": "Archive username-based recover access form with local validation.",
+    "tags": [
+      "Sign-In Sections",
+      "Username",
+      "recover"
+    ]
+  },
+  {
+    "slug": "setup-checklist-progress",
+    "name": "Setup Checklist Progress",
+    "category": "Help Centers",
+    "description": "A tap-to-complete setup checklist with a live progress bar.",
+    "tags": [
+      "Help Centers",
+      "Checklist",
+      "Interactive"
+    ]
+  },
+  {
+    "slug": "service-status-panel",
+    "name": "Service Status Panel",
+    "category": "Help Centers",
+    "description": "A dark status center with an overview and maintenance switch plus a support card.",
+    "tags": [
+      "Help Centers",
+      "Status",
+      "Tabs",
+      "Interactive"
+    ]
+  },
+  {
+    "slug": "role-permissions-table",
+    "name": "Role Permissions Table",
+    "category": "Help Centers",
+    "description": "Pick a role and its column lights up in a clean permissions table.",
+    "tags": [
+      "Help Centers",
+      "Table",
+      "Interactive"
+    ]
+  },
+  {
+    "slug": "glossary-letter-index",
+    "name": "Glossary Letter Index",
+    "category": "Help Centers",
+    "description": "A big-letter glossary with a jump bar and short definitions.",
+    "tags": [
+      "Help Centers",
+      "Glossary",
+      "Reference"
+    ]
+  },
+  {
+    "slug": "release-notes-timeline",
+    "name": "Release Notes Timeline",
+    "category": "Help Centers",
+    "description": "A dark vertical timeline of recent changes ending in a support route.",
+    "tags": [
+      "Help Centers",
+      "Release Notes",
+      "Timeline"
+    ]
+  },
+  {
+    "slug": "rainwork-project-tree",
+    "name": "Rainwork Project Tree",
+    "category": "Sidebars",
+    "description": "Foldable workspace tree with nested folders and an active project view.",
+    "tags": [
+      "Sidebars"
+    ]
+  },
+  {
+    "slug": "papertrail-icon-rail",
+    "name": "Papertrail Icon Rail",
+    "category": "Sidebars",
+    "description": "A stacked icon rail with a product switcher and a pinned preferences link.",
+    "tags": [
+      "Sidebars"
+    ]
+  }
+]
